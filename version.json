@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.2.0",
+  "latest_version": "2.2.1",
   "min_required_version": "2.0.0",
   "release_date": "2026-12-11",
-  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.0/Zalo.Auto.Sender.V2.Setup.2.2.0.exe",
-  "release_notes": "Phiên bản V2.2 (2.2.0): Cào DoanhNghiep.biz (khuyến cáo chọn từ trang 15 trở về sau để tăng tỷ lệ có SĐT), Bổ sung Danh Sách SĐT Chặn Loại Trừ, Tích hợp Email Marketing, Giám sát CPU/RAM/ROM & Bảo toàn 100% dữ liệu khi cập nhật.",
+  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.1/Zalo.Auto.Sender.V2.Setup.2.2.1.exe",
+  "release_notes": "Phiên bản V2.2.1 (2.2.1): Cào DoanhNghiep.biz (khuyến cáo chọn từ trang 15 trở về sau để tăng tỷ lệ có SĐT), Bổ sung Danh Sách SĐT Chặn Loại Trừ, Tích hợp Email Marketing, Giám sát CPU/RAM/ROM & Bảo toàn 100% dữ liệu khi cập nhật.",
   "force_update": false,
   "changelog": [
     "Nâng cấp Cào Data Doanh Nghiệp Mới: Tích hợp DoanhNghiep.biz (mặc định 100 trang đầu & DN mới từ 16/11), chọn nhiều Tỉnh/Thành & Phường/Xã. KHUYẾN CÁO: Nên chọn từ trang 15 trở về sau để tăng khả năng lấy được số điện thoại!",
