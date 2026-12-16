@@ -1,15 +1,15 @@
 {
-  "latest_version": "2.2.1",
+  "latest_version": "2.2.2",
   "min_required_version": "2.0.0",
-  "release_date": "2026-12-11",
-  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.1/Zalo.Auto.Sender.V2.Setup.2.2.1.exe",
-  "release_notes": "Phiên bản V2.2.1 (2.2.1): Cào DoanhNghiep.biz (khuyến cáo chọn từ trang 15 trở về sau để tăng tỷ lệ có SĐT), Bổ sung Danh Sách SĐT Chặn Loại Trừ, Tích hợp Email Marketing, Giám sát CPU/RAM/ROM & Bảo toàn 100% dữ liệu khi cập nhật.",
+  "release_date": "2026-12-16",
+  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.2/Zalo.Auto.Sender.V2.Setup.2.2.2.exe",
+  "release_notes": "Phiên bản V2.2.2 (2.2.2): Sửa lỗi màn hình trắng khi mở phần mềm trên một số máy Windows, thêm Tra cứu tự động HĐĐT NĐ 70 (MTT), Quản lý tài khoản đa kênh Zalo/Email/Facebook & Nâng cấp AI Lọc Data Facebook.",
   "force_update": false,
   "changelog": [
-    "Nâng cấp Cào Data Doanh Nghiệp Mới: Tích hợp DoanhNghiep.biz (mặc định 100 trang đầu & DN mới từ 16/11), chọn nhiều Tỉnh/Thành & Phường/Xã. KHUYẾN CÁO: Nên chọn từ trang 15 trở về sau để tăng khả năng lấy được số điện thoại!",
-    "Bổ sung Danh Sách SĐT Chặn / Loại Trừ (Cài Đặt Chung → SĐT Loại Trừ): Không gửi tin nhắn cho danh sách này trên MỌI chiến dịch (tạo mới, nạp thêm & đang chạy).",
-    "Tích hợp phân hệ Email Marketing & Tự Động Hóa (SMTP/Brevo, danh bạ, mẫu email, chiến dịch, workflow, tracking).",
-    "Theo dõi CPU • RAM • Ổ Đĩa (ROM) ngay hàng đáy app, tạm tắt tính năng ngầm / ứng dụng Windows ít dùng & nút Dọn Bộ Nhớ Đệm an toàn.",
-    "Bảo toàn 100% dữ liệu & chiến dịch đang dùng khi cập nhật nhờ chụp bản sao lưu .pre-update, ghi fsync và ưu tiên khôi phục từ dự phòng V2."
+    "Sửa triệt để lỗi màn hình trắng khi mở phần mềm trên một số máy tính Windows (khôi phục CalculateNativeWinOcclusion, tắt tăng tốc phần cứng GPU tránh xung đột driver đồ họa, nâng giới hạn bộ nhớ V8 & tự động khôi phục giao diện khi lỗi).",
+    "Tra cứu tự động HĐĐT theo Nghị định 70/2025/NĐ-CP (HĐĐT - MTT) trong Công cụ lọc data (API trực tiếp + OCR offline, hỗ trợ MST 10/12/13 số HKD & chi nhánh, bỏ qua dòng trống, lọc trạng thái trước khi xuất Excel & đẩy trực tiếp sang chiến dịch Zalo).",
+    "Nâng cấp mục Quản Lý Tài Khoản hỗ trợ quản lý tập trung cả 3 kênh: Zalo • Email • Facebook ngay trên cùng một màn hình.",
+    "Nâng cấp Lọc Data Facebook giao diện 2 cột quản lý Bộ Lọc + tích hợp AI tự học phân tích từ khóa nên lấy / nên bỏ.",
+    "Cải thiện giao diện tạo chiến dịch (Bước 1–2–3), hộp Chat Zalo Web (ẩn mã token) và tự động ẩn cửa sổ xác thực MaSoThue khi đã xác thực."
   ]
 }
