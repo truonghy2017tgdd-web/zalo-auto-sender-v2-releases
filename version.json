@@ -1,15 +1,16 @@
 {
-  "latest_version": "2.2.2",
+  "latest_version": "2.2.3",
   "min_required_version": "2.0.0",
-  "release_date": "2026-12-16",
-  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.2/Zalo.Auto.Sender.V2.Setup.2.2.2.exe",
-  "release_notes": "Phiên bản V2.2.2 (2.2.2): Sửa lỗi màn hình trắng khi mở phần mềm trên một số máy Windows, thêm Tra cứu tự động HĐĐT NĐ 70 (MTT), Quản lý tài khoản đa kênh Zalo/Email/Facebook & Nâng cấp AI Lọc Data Facebook.",
+  "release_date": "2026-12-25",
+  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.3/Zalo.Auto.Sender.V2.Setup.2.2.3.exe",
+  "release_notes": "Phiên bản V2.2.3 (2.2.3): Gửi video xem trực tiếp ngay trong khung chat Zalo (kèm gửi nhiều ảnh/video), theo dõi click link Zalo & mở rộng báo cáo chuyên sâu, nhân bản trọn bộ chiến dịch, sửa lỗi SMTP Email & tối ưu hiệu năng/giao diện.",
   "force_update": false,
   "changelog": [
-    "Sửa triệt để lỗi màn hình trắng khi mở phần mềm trên một số máy tính Windows (khôi phục CalculateNativeWinOcclusion, tắt tăng tốc phần cứng GPU tránh xung đột driver đồ họa, nâng giới hạn bộ nhớ V8 & tự động khôi phục giao diện khi lỗi).",
-    "Tra cứu tự động HĐĐT theo Nghị định 70/2025/NĐ-CP (HĐĐT - MTT) trong Công cụ lọc data (API trực tiếp + OCR offline, hỗ trợ MST 10/12/13 số HKD & chi nhánh, bỏ qua dòng trống, lọc trạng thái trước khi xuất Excel & đẩy trực tiếp sang chiến dịch Zalo).",
-    "Nâng cấp mục Quản Lý Tài Khoản hỗ trợ quản lý tập trung cả 3 kênh: Zalo • Email • Facebook ngay trên cùng một màn hình.",
-    "Nâng cấp Lọc Data Facebook giao diện 2 cột quản lý Bộ Lọc + tích hợp AI tự học phân tích từ khóa nên lấy / nên bỏ.",
-    "Cải thiện giao diện tạo chiến dịch (Bước 1–2–3), hộp Chat Zalo Web (ẩn mã token) và tự động ẩn cửa sổ xác thực MaSoThue khi đã xác thực."
+    "Gửi video xem trực tiếp (Native Playable Video) ngay trong khung chat Zalo có ảnh bìa & nút phát, không cần tải về; hỗ trợ gửi đồng thời nhiều hình ảnh hoặc kết hợp ảnh + video.",
+    "Tự động đo lường Click Link gửi qua Zalo (xem chi tiết từng lượt khách bấm theo chiến dịch và trên màn hình giám sát trực tiếp).",
+    "Mở rộng hệ thống Báo Cáo Chuyên Sâu (Nguồn Data, CRM & Thẻ Zalo, Email Marketing, Thị trường DN, Lọc Facebook) và bổ sung chỉ số Click Link Zalo trong Báo Cáo Tổng Hợp.",
+    "Nhân bản chiến dịch tự động sao chép đầy đủ mẫu tin, hình ảnh/video và cấu hình; sửa lỗi không nhận số điện thoại khi thêm khách vào chiến dịch đang có.",
+    "Sửa lỗi cấu hình Email SMTP (tự đồng bộ cổng 465 SSL / 587 STARTTLS, tự fallback TLS, ưu tiên IPv4) và bổ sung trường Email nhận phản hồi (Reply-To).",
+    "Tối ưu hiệu năng giảm giật lag, làm mượt thao tác cuộn dữ liệu Google Maps / Doanh nghiệp, đồng bộ hiệu ứng nút bấm và cải thiện màu sắc nút tài khoản / Bước 1–2–3."
   ]
 }
