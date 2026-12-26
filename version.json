@@ -1,16 +1,15 @@
 {
-  "latest_version": "2.2.3",
+  "latest_version": "2.2.4",
   "min_required_version": "2.0.0",
-  "release_date": "2026-12-25",
-  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.3/Zalo.Auto.Sender.V2.Setup.2.2.3.exe",
-  "release_notes": "Phiên bản V2.2.3 (2.2.3): Gửi video xem trực tiếp ngay trong khung chat Zalo (kèm gửi nhiều ảnh/video), theo dõi click link Zalo & mở rộng báo cáo chuyên sâu, nhân bản trọn bộ chiến dịch, sửa lỗi SMTP Email & tối ưu hiệu năng/giao diện.",
+  "release_date": "2026-12-26",
+  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.4/Zalo.Auto.Sender.V2.Setup.2.2.4.exe",
+  "release_notes": "Phiên bản V2.2.4 (2.2.4): Thêm quản lý đa API Key Google Gemini AI miễn phí trong tab Tài Khoản, nâng cấp Lọc Data Facebook (popup tạo bộ lọc mượt & AI tự quét bài theo thời gian sinh từ khóa), AI Dọn RAM nhanh & chống lỗi EPIPE, sửa lỗi 404 link Zalo và chuyển theo dõi click link sang mặc định tắt.",
   "force_update": false,
   "changelog": [
-    "Gửi video xem trực tiếp (Native Playable Video) ngay trong khung chat Zalo có ảnh bìa & nút phát, không cần tải về; hỗ trợ gửi đồng thời nhiều hình ảnh hoặc kết hợp ảnh + video.",
-    "Tự động đo lường Click Link gửi qua Zalo (xem chi tiết từng lượt khách bấm theo chiến dịch và trên màn hình giám sát trực tiếp).",
-    "Mở rộng hệ thống Báo Cáo Chuyên Sâu (Nguồn Data, CRM & Thẻ Zalo, Email Marketing, Thị trường DN, Lọc Facebook) và bổ sung chỉ số Click Link Zalo trong Báo Cáo Tổng Hợp.",
-    "Nhân bản chiến dịch tự động sao chép đầy đủ mẫu tin, hình ảnh/video và cấu hình; sửa lỗi không nhận số điện thoại khi thêm khách vào chiến dịch đang có.",
-    "Sửa lỗi cấu hình Email SMTP (tự đồng bộ cổng 465 SSL / 587 STARTTLS, tự fallback TLS, ưu tiên IPv4) và bổ sung trường Email nhận phản hồi (Reply-To).",
-    "Tối ưu hiệu năng giảm giật lag, làm mượt thao tác cuộn dữ liệu Google Maps / Doanh nghiệp, đồng bộ hiệu ứng nút bấm và cải thiện màu sắc nút tài khoản / Bước 1–2–3."
+    "Thêm tab Gemini AI (Miễn phí Google AI Studio) trong mục Tài Khoản: hiển thị dạng lưới thẻ tài khoản, hướng dẫn 4 bước lấy key miễn phí, lưu nhiều key tự động xoay vòng khi 429/lỗi, hỗ trợ cả AIza... và AQ..., tự dò model gemini-2.5-flash khả dụng.",
+    "Nâng cấp Lọc Data Facebook: mở popup nổi mượt mà khi bấm Tạo / Sửa Bộ Lọc, bổ sung AI tự quét bài viết theo thời lượng (3/5/10/15 phút hoặc tùy chỉnh) theo mô tả đối tượng khách hàng để tự động điền Từ khóa cần lấy & Loại bỏ.",
+    "Mở rộng Quản Lý Tài Nguyên (CPU • RAM • Ổ Đĩa): lưu danh sách phần mềm Đang dùng (Giữ lại), AI nhận diện ứng dụng chạy ngầm không thiết yếu, nút Dọn Dẹp Nhanh, khóa bảo vệ tiến trình hệ thống/console/dịch vụ nâng quyền và sửa triệt để lỗi EPIPE: broken pipe, write.",
+    "Sửa lỗi HTTP 404 khi mở link gửi Zalo do dính ký tự vô hình chống spam (%E2%80%8D/%E2%80%8C) và chuyển Theo dõi & đo lường người bấm vào link sang mặc định TẮT (người dùng cần mới tích bật khi tạo/sửa chiến dịch hoặc gửi thử nhanh).",
+    "Thiết kế lại thanh tiêu đề trên cùng 1 hàng gọn (54px), bỏ nút Tiện ích mở rộng bị trùng lặp."
   ]
 }
