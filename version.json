@@ -1,17 +1,15 @@
 {
-  "latest_version": "2.2.5",
+  "latest_version": "2.2.6",
   "min_required_version": "2.0.0",
-  "release_date": "2026-12-29",
-  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.5/Zalo.Auto.Sender.V2.Setup.2.2.5.exe",
-  "release_notes": "Phiên bản V2.2.5 (2.2.5): Chế độ gửi mặc định thông minh theo nguồn dữ liệu (Phễu 2 bước cho data ngoài bạn bè kèm thông báo quy định VN), Trợ lý AI tạo kịch bản Phễu 2 bước xưng hô lịch sự & dùng thẳng Key đã lưu, sửa lỗi gửi media Bước 1 & lấy đúng tên Zalo gốc Bước 2, mở rộng từ khóa đồng ý, sửa lặp tải Gemini AI và đồng bộ giao diện/màu chữ.",
+  "release_date": "2026-12-30",
+  "download_url": "https://github.com/truonghy2017tgdd-web/zalo-auto-sender-v2-releases/releases/download/v2.2.6/Zalo.Auto.Sender.V2.Setup.2.2.6.exe",
+  "release_notes": "Phiên bản V2.2.6 (2.2.6): Sửa triệt để lỗi Phễu 2 bước không tự động gửi Bước 2 khi khách phản hồi từ khóa (như OK / OK em) lúc đang bật gửi khi đồng ý kết bạn; bổ sung bắt tin nhắn real-time qua WebSocket và ưu tiên chính xác chiến dịch đang chờ.",
   "force_update": false,
   "changelog": [
-    "Chế độ gửi mặc định theo nguồn dữ liệu: Danh bạ bạn bè Zalo mặc định gửi thẳng 1 bước; các nguồn ngoài bạn bè (Excel, Nhóm, Google Sheets, Scraper) mặc định Phễu 2 bước kèm popup/banner nhắc quy định chống tin nhắn rác Việt Nam và hiệu ứng nhấp nháy nổi bật trên nút Chế độ gửi khác.",
-    "Sửa lỗi Phễu 2 bước: Bước 1 (xin phép) chỉ gửi text thuần; video/hình ảnh chỉ gửi ở Bước 2 sau khi khách đồng ý hoặc chấp nhận kết bạn.",
-    "Sửa lỗi Bước 2 hiển thị tên kèm SĐT do đã đổi tên gợi nhớ: ưu tiên lấy lại tên Zalo gốc trước khi đặt tên gợi nhớ (tự lọc sạch SĐT thừa) và truyền đủ giới tính để xưng hô chính xác.",
-    "Bổ sung Trợ lý AI tạo kịch bản Phễu 2 bước (Google Gemini): nạp 1 nội dung gốc để AI tự tách 3 cặp Bước 1 & Bước 2 xưng hô lịch sự (mở đầu bằng Dạ + Anh/Chị rõ ràng), căn giữa màn hình, thu gọn chọn phong cách thành dropdown và áp dụng cả 2 bước chỉ với 1 bấm.",
-    "Kết nối Trợ lý AI trực tiếp với kho API Key Gemini đã lưu trong phần mềm (tự xoay vòng khi 429/lỗi) và sửa lỗi treo Đang tải danh sách tài khoản Gemini AI.",
-    "Mở rộng bộ từ khóa nhận diện phản hồi đồng ý (ok em, oke, oki, uk, uh, được, dc, đồng ý, vâng, gửi qua, gửi xem, xem thử, báo giá, demo...) kèm bộ lọc phủ định cho được/dc.",
-    "Đồng bộ kiểu chữ toàn bộ khu vực Công cụ lọc data theo font chuẩn phần mềm, sửa tương phản màu chữ ở chế độ Sáng (nút Xóa trắng kho, nhãn Công cụ 2 và các nút pastel gradient) và tinh gọn thanh trên cùng (bỏ nút Gửi thử và Tin nhắn)."
+    "Sửa lỗi Phễu 2 bước: phản hồi từ khóa đồng ý (OK, OK em, uk...) và Đồng ý kết bạn luôn hoạt động song song (thỏa 1 trong 2 điều kiện là tự động gửi Bước 2 ngay).",
+    "Bổ sung giải mã tin nhắn đến real-time qua WebSocket (cmd=501) kèm chống trùng msgId để bắt phản hồi khách hàng tức thì, kể cả khi sidebar bị che bởi thông báo kết bạn.",
+    "Tách riêng cache lưu lịch sử (processedMemoryCache) và cache xử lý Opt-in (processedMessagesCache), tránh bị đánh dấu sớm làm rớt tin nhắn phản hồi.",
+    "Sửa lỗi dừng quét sớm (break -> continue) trong khung chat đang mở sau thông báo kết bạn và cho phép nhận diện phản hồi ngắn 1 ký tự (như Ừ).",
+    "Cập nhật thứ tự truy vấn SQL luôn ưu tiên bản ghi OPT_IN_FUNNEL chưa gửi Bước 2 và đúng tài khoản; làm rõ ghi chú checkbox kết bạn song song với từ khóa ở Bước 2."
   ]
 }
